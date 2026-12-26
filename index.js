@@ -21,17 +21,25 @@
 					maxSpeed: 50,
 					maxSpeedLocalStation: 22.2222,
 					maxAcceleration: .6944,
+					accelerationCurve: {
+						a0: .6944,
+						a1: .6944,
+						v1: 21.9,
+						v2: 21.9,
+						exponent: 1.2
+					},
 					maxDeceleration: .8333,
 					maxLateralAcceleration: 1.5625,
 					capacityPerCar: 173,
-					carLength: 20,
-					trainWidth: 3.15,
+					carLength: 19.5,
+					trainWidth: 3.05,
 					minCars: 8,
 					maxCars: 8,
 					carsPerCarSet: 8,
 					minStationLength: 165,
 					maxStationLength: 205,
 					stopTimeSeconds: 30,
+					turnaroundTimeSeconds: 120,
 					carCost: 1933333,
 					baseTrackCost: 42329,
 					baseStationCost: 24112e3,
@@ -44,15 +52,19 @@
 					trackClearance: 2.5,
 					maxSlopePercentage: 3.5,
 					minTurnRadius: 100,
-					minStationTurnRadius: 600
+					minStationTurnRadius: 600,
+					tphLimit: 30,
+					crossoverSpeed: 6.7
 				},
-				compatibleTrackTypes: ["standard"],
+				compatibleTrackTypes: ["kr-gtx", "standard"],
 				allowAtGradeRoadCrossing: false,
 				elevationMultipliers: {
 					DEEP_BORE: 1,
 					STANDARD_TUNNEL: 9,
 					CUT_AND_COVER: 9,
+					TRENCHED: 9,
 					AT_GRADE: 9,
+					RAMP: 9,
 					ELEVATED: 9
 				},
 				appearance: { color: "#800080" }
@@ -65,6 +77,13 @@
 					maxSpeed: 30.5555,
 					maxSpeedLocalStation: 16.6666,
 					maxAcceleration: .8333,
+					accelerationCurve: {
+						a0: .8333,
+						a1: .8333,
+						v1: 10.5,
+						v2: 21,
+						exponent: 2
+					},
 					maxDeceleration: .9722,
 					maxLateralAcceleration: 1.5,
 					capacityPerCar: 160,
@@ -76,6 +95,7 @@
 					minStationLength: 85,
 					maxStationLength: 210,
 					stopTimeSeconds: 30,
+					turnaroundTimeSeconds: 120,
 					carCost: 1133333,
 					baseTrackCost: 24534,
 					baseStationCost: 9309983,
@@ -88,15 +108,19 @@
 					trackClearance: 2,
 					maxSlopePercentage: 3.5,
 					minTurnRadius: 100,
-					minStationTurnRadius: 300
+					minStationTurnRadius: 300,
+					tphLimit: 30,
+					crossoverSpeed: 6.7
 				},
-				compatibleTrackTypes: ["standard"],
+				compatibleTrackTypes: ["kr-heavy-metro", "standard"],
 				allowAtGradeRoadCrossing: false,
 				elevationMultipliers: {
 					DEEP_BORE: 3,
 					STANDARD_TUNNEL: 1.4,
 					CUT_AND_COVER: 1,
+					TRENCHED: .55,
 					AT_GRADE: .55,
+					RAMP: .55,
 					ELEVATED: 1.6
 				},
 				appearance: { color: "#0052A4" }
@@ -109,17 +133,25 @@
 					maxSpeed: 22.2222,
 					maxSpeedLocalStation: 11.1111,
 					maxAcceleration: 1.1,
+					accelerationCurve: {
+						a0: 1.1,
+						a1: 1.1,
+						v1: 10,
+						v2: 17.6,
+						exponent: 2
+					},
 					maxDeceleration: 1.1,
 					maxLateralAcceleration: 1.646,
 					capacityPerCar: 103,
-					carLength: 16.35,
+					carLength: 17.2,
 					trainWidth: 2.65,
 					minCars: 2,
 					maxCars: 6,
 					carsPerCarSet: 2,
 					minStationLength: 35,
-					maxStationLength: 100,
+					maxStationLength: 105,
 					stopTimeSeconds: 30,
+					turnaroundTimeSeconds: 120,
 					carCost: 1666666,
 					baseTrackCost: 23074,
 					baseStationCost: 11305326,
@@ -132,15 +164,19 @@
 					trackClearance: 1.5,
 					maxSlopePercentage: 3.5,
 					minTurnRadius: 100,
-					minStationTurnRadius: 100
+					minStationTurnRadius: 100,
+					tphLimit: 30,
+					crossoverSpeed: 6.7
 				},
-				compatibleTrackTypes: ["standard"],
+				compatibleTrackTypes: ["kr-light-metro", "standard"],
 				allowAtGradeRoadCrossing: false,
 				elevationMultipliers: {
 					DEEP_BORE: 3,
 					STANDARD_TUNNEL: 1.4,
 					CUT_AND_COVER: 1,
+					TRENCHED: .55,
 					AT_GRADE: .55,
+					RAMP: .55,
 					ELEVATED: 1.6
 				},
 				appearance: { color: "#BDB017" }
@@ -153,7 +189,14 @@
 					maxSpeed: 16.6666,
 					maxSpeedLocalStation: 8.3333,
 					maxAcceleration: 1.2,
-					maxDeceleration: 1.4,
+					accelerationCurve: {
+						a0: 1.2,
+						a1: 1.2,
+						v1: 7.1,
+						v2: 11.9,
+						exponent: 3
+					},
+					maxDeceleration: 1.2,
 					maxLateralAcceleration: 2,
 					capacityPerCar: 49,
 					carLength: 7,
@@ -164,6 +207,7 @@
 					minStationLength: 40,
 					maxStationLength: 80,
 					stopTimeSeconds: 20,
+					turnaroundTimeSeconds: 120,
 					carCost: 939253,
 					baseTrackCost: 1542,
 					baseStationCost: 70033,
@@ -176,15 +220,28 @@
 					trackClearance: 1,
 					maxSlopePercentage: 6,
 					minTurnRadius: 25,
-					minStationTurnRadius: 80
+					minStationTurnRadius: 80,
+					tphLimit: 30,
+					crossoverSpeed: 6.7
 				},
-				compatibleTrackTypes: ["tram"],
+				compatibleTrackTypes: ["kr-tram", "tram"],
 				allowAtGradeRoadCrossing: true,
+				allowGradeCrossing: true,
+				gradeCrossingBaseCost: 15e4,
+				gradeCrossingMaintenancePerDay: 2500,
+				gradeCrossingTphLimit: {
+					highway: null,
+					major: 30,
+					medium: 30,
+					minor: 30
+				},
 				elevationMultipliers: {
 					DEEP_BORE: 3,
 					STANDARD_TUNNEL: 1.4,
 					CUT_AND_COVER: 1,
+					TRENCHED: .55,
 					AT_GRADE: .55,
+					RAMP: .55,
 					ELEVATED: 1.6
 				},
 				appearance: { color: "#FF4500" }
@@ -197,6 +254,13 @@
 					maxSpeed: 16.6666,
 					maxSpeedLocalStation: 8.3333,
 					maxAcceleration: 1.2,
+					accelerationCurve: {
+						a0: 1.2,
+						a1: 1.2,
+						v1: 7.1,
+						v2: 11.9,
+						exponent: 3
+					},
 					maxDeceleration: 1.5,
 					maxLateralAcceleration: 2,
 					capacityPerCar: 43,
@@ -208,6 +272,7 @@
 					minStationLength: 20,
 					maxStationLength: 40,
 					stopTimeSeconds: 20,
+					turnaroundTimeSeconds: 120,
 					carCost: 593333,
 					baseTrackCost: 1374,
 					baseStationCost: 6666666,
@@ -220,15 +285,28 @@
 					trackClearance: .5,
 					maxSlopePercentage: 8,
 					minTurnRadius: 15,
-					minStationTurnRadius: 25
+					minStationTurnRadius: 25,
+					tphLimit: 30,
+					crossoverSpeed: 6.7
 				},
-				compatibleTrackTypes: ["brt"],
+				compatibleTrackTypes: ["kr-brt", "brt"],
 				allowAtGradeRoadCrossing: true,
+				allowGradeCrossing: true,
+				gradeCrossingBaseCost: 15e4,
+				gradeCrossingMaintenancePerDay: 2500,
+				gradeCrossingTphLimit: {
+					highway: null,
+					major: 30,
+					medium: 30,
+					minor: 30
+				},
 				elevationMultipliers: {
 					DEEP_BORE: 24,
 					STANDARD_TUNNEL: 5.3,
 					CUT_AND_COVER: 2.6,
+					TRENCHED: 1,
 					AT_GRADE: 1,
+					RAMP: 1,
 					ELEVATED: 3.3
 				},
 				appearance: { color: "#77AF9C" }

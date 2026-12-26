@@ -56,9 +56,9 @@
 </tr>
 <tr>
 <td>Car length</td>
-<td>20m/car</td>
 <td>19.5m/car</td>
-<td>16.35m/car</td>
+<td>19.5m/car</td>
+<td>17.2m/car</td>
 <td>7m/module</td>
 <td>9.1m/module</td>
 </tr>
@@ -66,7 +66,7 @@
 <td>Platform Lenght</td>
 <td>165~205m</td>
 <td>85m~210m</td>
-<td>35m~100m</td>
+<td>35m~105m</td>
 <td>40m~80m</td>
 <td>20m~40m</td>
 </tr>
@@ -95,7 +95,7 @@
 <td>2.6x</td>
 </tr>
 <tr>
-<td>Construction Cost<br>(-4m~4.5m)</td>
+<td>Construction Cost<br>(-4m~5m)</td>
 <td>9x</td>
 <td>0.55x</td>
 <td>0.55x</td>
@@ -103,7 +103,7 @@
 <td>1x</td>
 </tr>
 <tr>
-<td>Construction Cost<br>(above 4.5m)</td>
+<td>Construction Cost<br>(above 5m)</td>
 <td>9x</td>
 <td>1.6x</td>
 <td>1.6x</td>
